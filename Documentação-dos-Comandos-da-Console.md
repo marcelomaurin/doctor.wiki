@@ -1,4 +1,4 @@
-# Documentação dos Comandos da Console
+
 
 Este projeto permite o controle de diversas funções através de comandos enviados pela console. Abaixo está a lista completa de comandos disponíveis, suas descrições e exemplos de uso.
 
