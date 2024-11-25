@@ -16,6 +16,17 @@ Este projeto permite o controle de diversas funções através de comandos envia
 - **Descrição:** Restaura as variáveis do sistema para seus valores padrão, como posições dos motores e variáveis de controle.
 - **Exemplo:** `RESET`
 
+### ESC
+- **Descrição:** Desativa o aviso sonoro (beep) ao definir a flag `flgBeep` como `false`.
+- **Exemplo:** `ESC`
+
+### MAN
+- **Descrição:** Exibe um manual básico dos comandos disponíveis no sistema.
+- **Exemplo:** `MAN`
+
+## Comandos de SOM
+Gestão de Som do Buzzer
+
 ### BEEP
 - **Descrição:** Ativa um aviso sonoro (beep). Define a flag `flgBeep` como `true`.
 - **Exemplo:** `BEEP`
@@ -24,24 +35,12 @@ Este projeto permite o controle de diversas funções através de comandos envia
 - **Descrição:** Toca uma sequência de sons (`a`, `b`, `c`) através do speaker conectado ao Arduino.
 - **Exemplo:** `SOUND`
 
-### ESC
-- **Descrição:** Desativa o aviso sonoro (beep) ao definir a flag `flgBeep` como `false`.
-- **Exemplo:** `ESC`
+## Comandos de Arquivo
+Armazena ou Le arquivos no SD
 
 ### LSTDIR
 - **Descrição:** Lista todos os arquivos presentes no cartão SD.
 - **Exemplo:** `LSTDIR`
-
-### MAN
-- **Descrição:** Exibe um manual básico dos comandos disponíveis no sistema.
-- **Exemplo:** `MAN`
-
-### REPORT
-- **Descrição:** Gera e imprime um relatório básico usando a função `Report()`.
-- **Exemplo:** `REPORT`
-
-## Comandos de Arquivo
-Armazena ou Le arquivos no SD
 
 ### LOAD=[nome_do_arquivo]
 - **Descrição:** Carrega um arquivo do cartão SD para o sistema. O nome do arquivo deve ser especificado após o sinal de igual.
@@ -56,7 +55,7 @@ Armazena ou Le arquivos no SD
 - **Exemplo:** `READ=arquivo.txt`
 
 ## Comandos de Variáveis de Armazenamento
-Armazena ou Lê variaveis de memória
+Armazena ou Lê variáveis de memória
 
 ### DEFMOD=[modulo,nova_configuracao]
 
