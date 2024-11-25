@@ -5,7 +5,7 @@ Ao hardware cabe ler a amostra disponibilizada, realizando o exame, e por fim ap
 
 Detalhes da realização deste exame são escondidos dos demais módulos, cabendo a este apenas 3 atividades externas, controlaveis.
 
-- Inicio da operação
+- Inicio da operação 
 Onde é informado ao módulo que o mesmo deve realizar o exame da amostra apresentada.
 
 - Aguarda resultado 
