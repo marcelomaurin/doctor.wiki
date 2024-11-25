@@ -343,3 +343,10 @@ O módulo de cartão SD é utilizado para armazenar e ler arquivos de configura�
 ---
 
 Essa documentação fornece uma visão detalhada dos dispositivos controlados pelo programa, incluindo suas funções e a pinagem correspondente. Use esta referência para configurar corretamente os dispositivos em seu projeto.
+
+
+## Comunicação
+O módulo de transporte é o segundo módulo na cadeia de comunicação
+1) Etapa de comunicação HMI <-> Transporte - Neste o transporte é escravo do HMI.
+2) Etapa de comunicação Transporte <-> Módulos - Neste o Módulo é escravo do transporte. Inicialmente  foi planejado ser realizado por I2C, porem após testes ficou estabelecido que a comunicação se dará através de serial. Onde cada módulo possuirá uma comunicação direta com o outro módulo.
+
