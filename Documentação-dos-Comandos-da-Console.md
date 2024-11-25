@@ -119,6 +119,7 @@ Comandos associados a movimentação do braço robótico.
 - **Descrição: Executa o script do Servo Motor
 
 ## Comando de Controle dos Modulos
+Responsável pela gestão dos Módulos
 
 ### CALLMODULO=[NRO]
 - **Descrição: Chama execução do Modulo
@@ -131,6 +132,31 @@ Comandos associados a movimentação do braço robótico.
 ### RETMODULO=[NRO]
 - **Descrição: Retorna o resultado do módulo processado
 - NRO - Numero do Módulo que será chamado (1-N)
+
+## Comando de Controle de Esteira
+Responsável pela movimentação e calibração da esteira.
+
+### ESTCALIB
+- **Descrição: Realiza a Calibração da Esteira, posicionando o ponto 0 e Fim de curso.
+
+### ESTMOVDIR=[NROPASSOS]
+- **Descrição: Realiza o avanço da esteira [NROPASSOS] 
+
+### ESTMOVESQ=[NROPASSOS]
+- **Descrição: Realiza o retorno da esteira [NROPASSOS]
+
+### ESTGRAVAMOD=[MODULO]
+- **Descrição: Grava a posição do modulo. 
+- ** [MODULO] - Posição 1 ate N.
+
+### ESTMOVINICIO
+- **Descrição: Posiciona no Inicio da Esteira.
+
+### ESTMOVFIM
+- **Descrição: Posiciona no Final da Esteira
+
+###ESTMOVMOD=[MODULO]
+- **Descrição: Posiciona na Posição gravada da Esteira.
 
 ---
 
