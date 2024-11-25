@@ -15,7 +15,20 @@ Este é perguntado se o exame foi finalizado, tendo sempre um retorno booleano.
 Este deve informar o laudo do exame processado. Cabendo a gestão da amostra a outros módulos.
 
 ## Quais módulos são permitidos? 
-Não há restrição sobre o tipo de exame, que seja possível de ser realizado. 
+Não há restrição sobre o tipo de exame, que seja possível de ser realizado.
+
+## Módulo de PH
+
+### Lista de componentes 
+Para a construção do módulo de PH são utilizadas:
+- Arduino NANO
+- Shield Nano
+- Módulo de PH para arduino.
+- Módulo de controle de motor de passo
+- Motor de passo NEMA 17
+- 1 x FIM de Curso
+- Peças para construção de CNC
+- Peças impressas em impressora 3D (ABS/PLA)
 Como o sistema é flexível, em teoria qualquer tipo de exame poderia ser incluído.
 
 ## Comandos de comunicação
