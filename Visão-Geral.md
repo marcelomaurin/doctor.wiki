@@ -1,6 +1,6 @@
 
 
-## Visão Geral
+## Divisão lógica dos módulos
 
 O DOCTOR é um trabalho de conclusão do curso de Sistemas Biomédicos. Com o objetivo de validar o conceito de projeto modular de equipamento laboratorial.
 
