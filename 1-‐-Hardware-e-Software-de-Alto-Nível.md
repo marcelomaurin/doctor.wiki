@@ -21,4 +21,32 @@ Entre elas:
 - Configurações
 - Comunicação com Hardware
 
+## Relação de Hardwares
+- RASPBERRY PI 4 4Gb de RAM
+- Tela Touch Screen VGA/USB
+- RFID USB
+- Impressora Térmica 52Colunas padrão USB/Serial compatível com ESCPOS
+- Leitor de Código de Barras USB
+- SD 32Gb para armazenamento
+- USB Sound Card 
+- Microfone de captura 
+
+## Relação software para desenvolvimento
+- LAZARUS (FREE PASCAL)
+- PYTHON
+- APACHE/PHP
+- MYSQL
+- PHPMYADMIN
+- WORDPRES
+
+## Relação de software desenvolvidos.
+ - Script Python para captura de voz para texto
+ - Script Python para analise de textos de voz para interpretação de comandos.
+ - Aplicação HMI para controle de operações e controle de acesso.
+ - Scripts BATCH para integração e Start da aplicação.
+
+
+
+
+
 
