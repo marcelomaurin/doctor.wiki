@@ -48,6 +48,21 @@ A principal aplicação deste sistema é em ambientes onde a automação de tare
 5. **Feedback Imediato e Audível:**
    - A inclusão de um speaker para emitir alertas sonoros oferece feedback instantâneo para o usuário, útil em ambientes onde o monitoramento visual contínuo não é prático.
 
+## Relação de Hardwares para o módulo
+- Arduino Mega
+- Arduino Shield Mega
+- Kit braço robótico MARK2
+- Impressora Térmica OEM TTL
+- Controlador de motor de passo
+- Buzzer
+- Tela Touch Screen Nextion 3.7 polegadas Serial
+- 2 Fim de curso
+- 4 micro servos motores
+- Diversas peças para construção de CNC
+- Fontes 12V e 5V
+- Impressora 3D para impressão de peças plásticas em ABS e PLA
+
+
 
 ## Comandos Básicos
 
