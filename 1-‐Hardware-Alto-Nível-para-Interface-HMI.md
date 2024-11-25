@@ -45,6 +45,8 @@ Entre elas:
  - Aplicação HMI para controle de operações e controle de acesso.
  - Scripts BATCH para integração e Start da aplicação.
 
+### Apresentação do Reconhecimento de voz
+[![Reconheciemento de Voz](https://img.youtube.com/vi/L8vDIF4LsEg/0.jpg)](https://www.youtube.com/watch?v=L8vDIF4LsEg)
 
 
 ## Comunicação
