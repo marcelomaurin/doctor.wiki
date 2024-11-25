@@ -41,6 +41,7 @@ Este projeto permite o controle de diversas funções através de comandos envia
 - **Exemplo:** `REPORT`
 
 ## Comandos de Arquivo
+Armazena ou Le arquivos no SD
 
 ### LOAD=[nome_do_arquivo]
 - **Descrição:** Carrega um arquivo do cartão SD para o sistema. O nome do arquivo deve ser especificado após o sinal de igual.
@@ -54,12 +55,20 @@ Este projeto permite o controle de diversas funções através de comandos envia
 - **Descrição:** Lê e exibe o conteúdo de um arquivo do cartão SD.
 - **Exemplo:** `READ=arquivo.txt`
 
-## Comandos de Configuração
+## Comandos de Variáveis de Armazenamento
+Armazena ou Lê variaveis de memória
 
 ### DEFMOD=[modulo,nova_configuracao]
 
-- **Descrição:** Define uma nova configuração para o módulo especificado.
+- **Descrição:** Define uma nova configuração para a variavel especificada.
 - **Exemplo:** `DEFMOD=1,5000` (Define a posição do `LOCAL_DEFMOD1` para 5000).
+
+### READMOD=[modulo,nova_configuracao]
+- **Descrição:** Lê valor gravado na variável especifica
+- **Exemplo:** `DEFMOD=1`
+
+## Comandos de Tela Nextion
+Controla funcionalidades associadas ao nextion.
 
 ### SHOW=[nome_da_pagina]
 Mostra determinada página pelo nome
