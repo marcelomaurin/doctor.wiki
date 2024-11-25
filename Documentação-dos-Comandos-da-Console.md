@@ -57,10 +57,12 @@ Este projeto permite o controle de diversas funções através de comandos envia
 ## Comandos de Configuração
 
 ### DEFMOD=[modulo,nova_configuracao]
+
 - **Descrição:** Define uma nova configuração para o módulo especificado.
 - **Exemplo:** `DEFMOD=1,5000` (Define a posição do `LOCAL_DEFMOD1` para 5000).
 
 ### SHOW=[nome_da_pagina]
+Mostra determinada página pelo nome
 - **Descrição:** Exibe uma página específica no display Nextion.
 - **Exemplo:** `SHOW=Menu`
 
@@ -97,35 +99,37 @@ Este projeto permite o controle de diversas funções através de comandos envia
 - **Exemplo:** `RELE02=OFF`
 
 ## Comandos de Movimentação de Servos do Braço Robótico
+Comandos associados a movimentação do braço robótico.
 
 ### SERVOSEL=[ServoNro]
-ServoNro - Numero da seleção do servo
+- **Descrição: Seleciona o Eixo para movimentação
+- **Exemplo:** ServoNro - Numero da seleção do servo
 - 1 Rotação
 - 2 Servo A
 - 3 Servo B
 - 4 Garra
 
 ### SERVOMOV=[Movimento]
-Movimento - Angulo de ataque do servo (0 - 180)
+- **Descrição: Movimento - Angulo de ataque do servo (0 - 180)
 
 ### SAVESERVOSCRIPT=[FILENAME]
-Salva o script do Servo Motor
+- **Descrição: Salva o script do Servo Motor
 
 ### RUNSERVOSCRIPT=[FILENAME]
-Executa o script do Servo Motor
+- **Descrição: Executa o script do Servo Motor
 
 ## Comando de Controle dos Modulos
 
 ### CALLMODULO=[NRO]
-Chama execução do Modulo
+- **Descrição: Chama execução do Modulo
 - NRO - Numero do Módulo que será chamado (1-N)
 
 ### WAITMODULO=[NRO]
-Espera a execução do Módulo que será chamado
+- **Descrição: Espera a execução do Módulo que será chamado
 - NRO - Numero do Módulo que será chamado (1-N)
 
 ### RETMODULO=[NRO]
-Retorna o resultado do módulo processado
+- **Descrição: Retorna o resultado do módulo processado
 - NRO - Numero do Módulo que será chamado (1-N)
 
 ---
