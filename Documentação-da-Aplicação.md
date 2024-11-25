@@ -11,7 +11,7 @@ A principal aplicação deste sistema é em ambientes onde a automação de tare
 1. **Controlar Precisamente Motores de Passo:**
    - O sistema permite a movimentação precisa de componentes através de motores de passo, essencial em processos que requerem posicionamento exato, como calibração de equipamentos ou manipulação de amostras.
 
-2. **Gerenciar Dispositivos Externos com Relés:**
+2. **Gerenciar Dispositivos Externos como Relés:**
    - Relés podem ser usados para ligar e desligar equipamentos externos, como motores ou sistemas de iluminação, permitindo automação em processos industriais ou laboratoriais.
 
 3. **Monitorar e Registrar Condições Ambientais:**
@@ -22,6 +22,17 @@ A principal aplicação deste sistema é em ambientes onde a automação de tare
 
 5. **Imprimir Relatórios e Etiquetas:**
    - A integração com uma impressora térmica facilita a impressão de etiquetas, códigos de barras, e relatórios, o que é útil em ambientes onde a rastreabilidade e documentação são essenciais.
+
+6. **Armazenar Informações em Mídia de armazenamento e EEPRON
+   - A integração permite Ler e gravar em diferentes tipos de mídias.
+
+7. **Movimentar Esteira
+   - Movimentação e Calibração da esteira.
+
+8. **Movimentar Braço robótico (Servos motores)
+   - Criar, Modificar e Rodar scripts de movimentação de servos motores.
+   - Posicionar Servos individualmente.
+
 
 ## Facilidades Oferecidas
 
