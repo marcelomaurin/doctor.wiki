@@ -19,4 +19,6 @@ Entre elas:
 - Controle de acesso
 - Cadastros de amostras
 - Configurações
-- 
+- Comunicação com Hardware
+
+
