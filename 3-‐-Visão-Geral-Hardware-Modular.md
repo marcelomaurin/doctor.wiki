@@ -14,7 +14,11 @@ Este é perguntado se o exame foi finalizado, tendo sempre um retorno booleano.
 - Emite Laudo
 Este deve informar o laudo do exame processado. Cabendo a gestão da amostra a outros módulos.
 
-## Comandos de comunicacao
+## Quais módulos são permitidos? 
+Não há restrição sobre o tipo de exame, que seja possível de ser realizado. 
+Como o sistema é flexível, em teoria qualquer tipo de exame poderia ser incluído.
+
+## Comandos de comunicação
 Responsável pela gestão dos Módulos
 
 - CALLMODULO
@@ -26,5 +30,8 @@ Responsável pela gestão dos Módulos
 - RETMODULO
 **Descrição: Retorna o resultado do módulo processado
 
+## Operações externas
+Detalhes de calibração do módulo, bem como parametrização devem ser feitos externamente a comunicação basica.
+Para tanto é permitido que cada módulo possua uma conexão independente com o HMI. Permitindo que este seja carregado uma aplicação especifica para sua configuração e calibração.
 
 
