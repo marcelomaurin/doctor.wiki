@@ -48,5 +48,7 @@ Detalhes de calibração do módulo, bem como parametrização devem ser feitos 
 Para tanto é permitido que cada módulo possua uma conexão independente com o HMI. Permitindo que este seja carregado uma aplicação especifica para sua configuração e calibração.
 
 
-
+## Comunicação Entre Transporte e Módulo
+A comunicação se dá através de serial, onde o módulo de transporte é mestre.
+O módulo de transporte envia o comando ao módulo e aguarda sua conclusão.
 
