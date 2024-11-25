@@ -2,11 +2,45 @@
 
 ## Visão Geral
 
-Esta aplicação foi desenvolvida para automatizar e controlar um sistema de laboratório, onde diversos dispositivos eletrônicos e mecânicos, como motores de passo, relés, sensores e dispositivos de interface como o display Nextion e a impressora térmica, são gerenciados de maneira centralizada. O sistema foi projetado para ser flexível, permitindo a configuração e operação por meio de comandos simples enviados via console.
+O DOCTOR é um trabalho de conclusão do curso de Sistemas Biomédicos. Com o objetivo de validar o conceito de projeto modular de equipamento laboratorial.
 
+Neste conceito, será possível criar módulos independentes, porem integráveis em uma arquitetura robusta e modular, permitindo aproveitar partes do equipamento, agregando novos recursos totalmente intercambiáveis.
+
+## Características 
+O Doctor possui 3 grandes etapas:
+1) Hardware e Software de Alto Nível
+2) Hardware de Transporte
+3) Hardware Modular
+
+### Hardware e Software de Alto Nível
+Equivalente a um computador, este hardware é gerido por um sistema operacional Linux, em uma arquitetura ARM (RASPBERRY PI 4).
+São recursos utilizados:
+- Desenvolvimento Lazarus (Free Pascal) para IHM
+- Programação APACHE/PHP/WORDPRES
+- Banco de Dados MYSQL
+
+São responsábilidades deste módulo:
+- Orquestração e configuração da aplicação
+- Gestão de Amostras
+- Impressões de Etiquetas
+- Gestão de Acesso
+
+### Hardware de Transporte
+O hardware de transporte, irá permitir pegar a amostra, e transporta-la, executando um script treinado, permitindo assim que um ou mais módulos sejam realizados para realização de um exame.
+
+O módulo de transporte realiza de fato uma receita pré definida, ativando e configurando etapas do equipamento para conclusão e comunicação de diversos equipamentos existentes.
+Permite uma complexa programação, associando a diversos hardwares distintos.
+
+### Hardware Modular
+É o hardware individual pela realização de apenas um exame ou teste. 
+Cada módulo possui um micro controlador, e possui apenas 3 comandos com o mundo externo:
+[CALLMODULO=[NRO]](https://github.com/marcelomaurin/doctor/wiki/Documenta%C3%A7%C3%A3o-dos-Comandos-da-Console#callmodulonro)
+[WAITMODULO=[NRO]](https://github.com/marcelomaurin/doctor/wiki/Documenta%C3%A7%C3%A3o-dos-Comandos-da-Console#waitmodulonro)
+[RETMODULO=[NRO]](https://github.com/marcelomaurin/doctor/wiki/Documenta%C3%A7%C3%A3o-dos-Comandos-da-Console#retmodulonro)
 
 
 ## Conclusão
-
-Este sistema é uma solução poderosa e flexível para automação e controle de ambientes laboratoriais e industriais, proporcionando aos usuários um controle detalhado e centralizado sobre múltiplos dispositivos. Sua facilidade de uso e ampla gama de aplicações fazem dele uma ferramenta valiosa para qualquer ambiente que necessite de automação precisa e eficiente.
+Através deste equipamento, é apresentado um conceito único, que permite um aproveitamento integrado, onde reduz o custo de aquisição de novos equipamentos, pois permite o aproveitamento de partes comuns. E agregando características a equipamentos já produzidos.
+A validação deste conceito, permite o desenvolvimento de um novo tipo de conceito, onde é possível diversos fabricantes conversarem entre sí, desenvolvendo módulos. E aproveitando conceitos, sem a necessidade de construção integral de equipamentos.
+Reduzindo drasticamente o custo, e aumentando a produtividade. Tornando a área da saúde mais sustentável e menos dispendiosa.
 
