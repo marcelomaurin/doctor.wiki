@@ -14,6 +14,9 @@ Este é perguntado se o exame foi finalizado, tendo sempre um retorno booleano.
 - Emite Laudo
 Este deve informar o laudo do exame processado. Cabendo a gestão da amostra a outros módulos.
 
+## Vídeo
+`https://youtube.com/shorts/j2v38-neGK8?si=D_TQzv85ikMxQqod`
+
 ## Quais módulos são permitidos? 
 Não há restrição sobre o tipo de exame, que seja possível de ser realizado.
 
