@@ -42,9 +42,9 @@ Permite uma complexa programação, associando a diversos hardwares distintos.
 ### Hardware Modular
 É o hardware individual pela realização de apenas um exame ou teste. 
 Cada módulo possui um micro controlador, e possui apenas 3 comandos com o mundo externo:
-[CALLMODULO=[NRO]](https://github.com/marcelomaurin/doctor/wiki/Documenta%C3%A7%C3%A3o-dos-Comandos-da-Console#callmodulonro)
-[WAITMODULO=[NRO]](https://github.com/marcelomaurin/doctor/wiki/Documenta%C3%A7%C3%A3o-dos-Comandos-da-Console#waitmodulonro)
-[RETMODULO=[NRO]](https://github.com/marcelomaurin/doctor/wiki/Documenta%C3%A7%C3%A3o-dos-Comandos-da-Console#retmodulonro)
+- [CALLMODULO=[NRO]](https://github.com/marcelomaurin/doctor/wiki/Documenta%C3%A7%C3%A3o-dos-Comandos-da-Console#callmodulonro)
+- [WAITMODULO=[NRO]](https://github.com/marcelomaurin/doctor/wiki/Documenta%C3%A7%C3%A3o-dos-Comandos-da-Console#waitmodulonro)
+- [RETMODULO=[NRO]](https://github.com/marcelomaurin/doctor/wiki/Documenta%C3%A7%C3%A3o-dos-Comandos-da-Console#retmodulonro)
 
 
 ## Conclusão
