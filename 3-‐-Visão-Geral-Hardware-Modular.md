@@ -35,3 +35,5 @@ Detalhes de calibração do módulo, bem como parametrização devem ser feitos 
 Para tanto é permitido que cada módulo possua uma conexão independente com o HMI. Permitindo que este seja carregado uma aplicação especifica para sua configuração e calibração.
 
 
+
+
