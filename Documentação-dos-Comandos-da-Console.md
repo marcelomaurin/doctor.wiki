@@ -158,6 +158,19 @@ Responsável pela movimentação e calibração da esteira.
 ###ESTMOVMOD=[MODULO]
 - **Descrição: Posiciona na Posição gravada da Esteira.
 
+## Comandos de Controle de Impressão
+Responsável pela impressão da Etiqueta.
+
+###IMPTXT=[TEXTO]
+- **Descrição: Imprime um texto
+
+###IMPBAR2=[TEXTO]
+- **Descrição: Imprime um código de barras
+
+###IMPCUT
+- **Descrição: Corte de papel (quando disponível)
+
+
 ---
 
 Esses comandos permitem o controle completo do sistema por meio da console, facilitando a interação e o gerenciamento das operações disponíveis.
