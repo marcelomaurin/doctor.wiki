@@ -231,13 +231,13 @@ Responsável pela movimentação e calibração da esteira.
 ## Comandos de Controle de Impressão
 Responsável pela impressão da Etiqueta.
 
-###IMPTXT=[TEXTO]
+### IMPTXT=[TEXTO]
 - **Descrição: Imprime um texto
 
-###IMPBAR2=[TEXTO]
+### IMPBAR2=[TEXTO]
 - **Descrição: Imprime um código de barras
 
-###IMPCUT
+### IMPCUT
 - **Descrição: Corte de papel (quando disponível)
 
 
