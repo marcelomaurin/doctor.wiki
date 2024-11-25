@@ -96,6 +96,24 @@ Este projeto permite o controle de diversas funções através de comandos envia
 - **Descrição:** Liga ou desliga o relé 02.
 - **Exemplo:** `RELE02=OFF`
 
+## Comandos de Movimentação de Servos do Braço Robótico
+
+### SERVOSEL=[ServoNro]
+ServoNro - Numero da seleção do servo
+- 1 Rotação
+- 2 Servo A
+- 3 Servo B
+- 4 Garra
+
+### SERVOMOV=[Movimento]
+Movimento - Angulo de ataque do servo (0 - 180)
+
+### SAVESERVOSCRIPT=[FILENAME]
+Salva o script do Servo Motor
+
+### RUNSERVOSCRIPT=[FILENAME]
+Executa o script do Servo Motor
+
 ---
 
 Esses comandos permitem o controle completo do sistema por meio da console, facilitando a interação e o gerenciamento das operações disponíveis.
