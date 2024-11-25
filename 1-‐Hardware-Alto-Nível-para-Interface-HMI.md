@@ -47,6 +47,15 @@ Entre elas:
 
 
 
+## Comunicação
+A comunicação entre o HMI e os módulos e o transporte é feito através de USB.
+
+## Objetivos da comunicação
+### HMI e Transporte
+A comunicação entre o HMI e o Transporte é para realização das operações e gestão de comandos.
+
+### HMI e Módulos
+A comunicação entre o HMI e os demais módulos é por USB Serial, porem é destinado apenas a funções de carga de firmware e debug. Pois todas as comunicações são feitas diretamente pelo transporte para os módulos.
 
 
 
