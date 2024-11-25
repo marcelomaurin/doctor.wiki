@@ -114,6 +114,20 @@ Salva o script do Servo Motor
 ### RUNSERVOSCRIPT=[FILENAME]
 Executa o script do Servo Motor
 
+## Comando de Controle dos Modulos
+
+### CALLMODULO=[NRO]
+Chama execução do Modulo
+- NRO - Numero do Módulo que será chamado (1-N)
+
+### WAITMODULO=[NRO]
+Espera a execução do Módulo que será chamado
+- NRO - Numero do Módulo que será chamado (1-N)
+
+### RETMODULO=[NRO]
+Retorna o resultado do módulo processado
+- NRO - Numero do Módulo que será chamado (1-N)
+
 ---
 
 Esses comandos permitem o controle completo do sistema por meio da console, facilitando a interação e o gerenciamento das operações disponíveis.
