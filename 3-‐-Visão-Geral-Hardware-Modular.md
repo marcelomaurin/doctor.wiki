@@ -17,13 +17,13 @@ Este deve informar o laudo do exame processado. Cabendo a gestão da amostra a o
 ## Comandos de comunicacao
 Responsável pela gestão dos Módulos
 
--- CALLMODULO
+- CALLMODULO
 **Descrição: Chama execução do Modulo
 
--- WAITMODULO
+- WAITMODULO
 **Descrição: Espera a execução do Módulo que será chamado
 
--- RETMODULO
+- RETMODULO
 **Descrição: Retorna o resultado do módulo processado
 
 
