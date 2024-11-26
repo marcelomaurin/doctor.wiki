@@ -4,7 +4,8 @@ E visa atender e documentar o projeto DOCTOR.
 
 Por se tratar de um trabalho conclusão de curso de Sistemas Biomédicos - FATEC -RP, ainda esta em fase de construção.
 
-Tendo previsão de entrega para 2025.
+Tendo previsão de entrega para 2025, podendo ainda sofrer modificação conforme seu desenvolvimento.
+
 
 ## Entenda o projeto
 [![Explicação do projeto](https://img.youtube.com/vi/vHSf_7R83Xo/0.jpg)](https://www.youtube.com/watch?v=vHSf_7R83Xo)
