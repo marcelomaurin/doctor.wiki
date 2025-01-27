@@ -1,169 +1,195 @@
 
-# **Módulo de Transporte**
+## Módulo de Transporte - Documentação Atualizada
 
-O módulo de transporte permite o controle de diversas funções através de comandos enviados pela console. Abaixo está a lista completa de comandos disponíveis, suas descrições e exemplos de uso.
+### Introdução
 
----
+O módulo de transporte permite o controle automatizado de diversas funções por meio de comandos enviados via console. Estes comandos são projetados para operar de forma precisa, garantindo flexibilidade e automação em processos laboratoriais, industriais e outros ambientes que necessitem de tarefas repetitivas e controladas.
 
-## **Aplicação e Uso**
+### Comandos do Sistema
 
-A principal aplicação deste sistema é em ambientes onde a automação de tarefas repetitivas, precisas e controladas é necessária. Exemplos incluem laboratórios de pesquisa, sistemas de controle de qualidade e automação industrial. 
+Abaixo estão os comandos disponíveis no sistema, divididos por categorias. Esta lista inclui correções e melhorias com base na análise do código-fonte.
 
-### **Funcionalidades Principais**
-1. **Controle Preciso de Motores de Passo:**
-   - Permite movimentação precisa de componentes, essencial em processos que requerem posicionamento exato, como calibração ou manipulação de amostras.
+#### Comandos Básicos
 
-2. **Gerenciamento de Dispositivos Externos:**
-   - Relés controlam dispositivos como motores e sistemas de iluminação.
+1. **BEGIN**
+   - Reinicia o sistema, executando a função `Reset()` para restaurar todos os parâmetros e variáveis ao estado inicial.
+   - **Exemplo:** `BEGIN`
 
-3. **Monitoramento Ambiental:**
-   - Sensores DHT22 fornecem dados de temperatura e umidade em tempo real.
+2. **END**
+   - Similar ao comando `BEGIN`, executa o comando `Reset()` e retorna todos os parâmetros ao estado inicial.
+   - **Exemplo:** `END`
 
-4. **Interface Gráfica via Display Nextion:**
-   - Oferece uma experiência intuitiva ao usuário, permitindo visualização e interação com o sistema.
+3. **RESET**
+   - Restaura todas as variáveis do sistema para seus valores padrão.
+   - **Exemplo:** `RESET`
 
-5. **Impressão de Etiquetas e Relatórios:**
-   - Integração com impressora térmica para impressão de etiquetas, códigos de barras e relatórios.
+4. **ESC**
+   - Desativa o aviso sonoro (beep) ao definir a flag `flgBeep` como `false`.
+   - **Exemplo:** `ESC`
 
-6. **Armazenamento e Leitura de Dados:**
-   - Suporte a cartões SD para armazenamento e recuperação de informações.
+5. **MAN**
+   - Exibe um manual básico dos comandos disponíveis no sistema.
+   - **Exemplo:** `MAN`
 
-7. **Movimentação de Esteira:**
-   - Controle e calibração da esteira para tarefas automatizadas.
+#### Comandos de Som
 
-8. **Controle de Braço Robótico:**
-   - Scripts para movimentação e posicionamento de servos motores.
+1. **BEEP**
+   - Ativa um aviso sonoro (beep). Define a flag `flgBeep` como `true`.
+   - **Exemplo:** `BEEP`
 
----
+2. **SOUND**
+   - Toca uma sequência de sons pelo speaker conectado.
+   - **Exemplo:** `SOUND`
 
-## **Facilidades Oferecidas**
+#### Comandos de Arquivo
 
-1. **Controle Centralizado via Console:**
-   - Operações totalmente configuráveis por comandos.
+1. **LSTDIR**
+   - Lista todos os arquivos no cartão SD.
+   - **Exemplo:** `LSTDIR`
 
-2. **Configuração Flexível:**
-   - Scripts personalizáveis e suporte a configuração em tempo real.
+2. **LOAD=[nome_do_arquivo]**
+   - Carrega um arquivo do cartão SD para o sistema.
+   - **Exemplo:** `LOAD=arquivo.txt`
 
-3. **Monitoramento em Tempo Real:**
-   - Informações ambientais e operacionais atualizadas constantemente.
+3. **DELFILE=[nome_do_arquivo]**
+   - Exclui um arquivo especificado do cartão SD.
+   - **Exemplo:** `DELFILE=arquivo.txt`
 
-4. **Automação Eficiente:**
-   - Controle de relés, motores de passo e outros dispositivos.
+4. **READ=[nome_do_arquivo]**
+   - Lê e exibe o conteúdo de um arquivo do cartão SD.
+   - **Exemplo:** `READ=arquivo.txt`
 
-5. **Feedback Audível:**
-   - Alertas sonoros imediatos para facilitar a interação.
+#### Comandos de Variáveis de Armazenamento
 
----
+1. **DEFMOD=[modulo, valor]**
+   - Define um valor para uma variável especificada no módulo.
+   - **Exemplo:** `DEFMOD=1,5000`
 
-## **Lista de Comandos**
+2. **READMOD=[modulo]**
+   - Lê o valor armazenado em uma variável de módulo.
+   - **Exemplo:** `READMOD=1`
 
-### **Comandos Básicos**
-- **BEGIN:** Reinicia o sistema e redefine parâmetros.
-  - Exemplo: `BEGIN`
-- **END:** Similar ao `BEGIN`, reinicia variáveis e parâmetros.
-  - Exemplo: `END`
-- **RESET:** Restaura variáveis para valores padrão.
-  - Exemplo: `RESET`
-- **MAN:** Exibe um manual básico dos comandos disponíveis.
-  - Exemplo: `MAN`
+#### Comandos para Tela Nextion
 
-### **Comandos de Som**
-- **BEEP:** Ativa aviso sonoro.
-  - Exemplo: `BEEP`
-- **SOUND:** Reproduz uma sequência sonora.
-  - Exemplo: `SOUND`
+1. **SHOW=[nome_da_pagina]**
+   - Exibe uma página específica no display.
+   - **Exemplo:** `SHOW=Menu`
 
-### **Comandos de Arquivo**
-- **LSTDIR:** Lista arquivos no cartão SD.
-  - Exemplo: `LSTDIR`
-- **LOAD=[nome_do_arquivo]:** Carrega arquivo do SD.
-  - Exemplo: `LOAD=arquivo.txt`
-- **DELFILE=[nome_do_arquivo]:** Deleta arquivo especificado.
-  - Exemplo: `DELFILE=arquivo.txt`
-- **READ=[nome_do_arquivo]:** Lê conteúdo de arquivo.
-  - Exemplo: `READ=arquivo.txt`
+2. **NTFLD:[campo]=[valor]**
+   - Atualiza um campo de texto no display.
+   - **Exemplo:** `NTFLD:temp=25.3`
 
-### **Comandos de Tela Nextion**
-- **SHOW=[nome_da_pagina]:** Mostra página específica.
-  - Exemplo: `SHOW=Menu`
-- **NTFLD:[campo]=[valor]:** Atualiza campo no display.
-  - Exemplo: `NTFLD:temp=25.3`
-- **MENSAGEM=[mensagem]:** Exibe mensagem no display.
-  - Exemplo: `MENSAGEM=Sistema Iniciado`
+3. **MENSAGEM=[mensagem]**
+   - Exibe uma mensagem na página de mensagem do display.
+   - **Exemplo:** `MENSAGEM=Sistema Iniciado`
 
-### **Comandos de Operação**
-- **MOPERACAO:** Inicia modo operacional.
-  - Exemplo: `MOPERACAO`
-- **MCONFIG:** Inicia modo de configuração.
-  - Exemplo: `MCONFIG`
+4. **MSGSTOP=[mensagem]**
+   - Exibe uma mensagem e aguarda a confirmação do usuário.
+   - **Exemplo:** `MSGSTOP=Processo Finalizado`
 
-### **Comandos de Controle de Relés**
-- **RELE01=[ON|OFF]:** Liga/desliga relé 01.
-  - Exemplo: `RELE01=ON`
-- **RELE02=[ON|OFF]:** Liga/desliga relé 02.
-  - Exemplo: `RELE02=OFF`
+#### Comandos de Operação
 
-### **Comandos de Braço Robótico**
-- **SERVOSEL=[ServoNro]:** Seleciona servo para movimentação.
-  - Exemplo: `SERVOSEL=1`
-- **SERVOMOV=[Movimento]:** Move servo ao ângulo especificado.
-  - Exemplo: `SERVOMOV=90`
-- **SAVESERVOSCRIPT=[FILENAME]:** Salva script de servo.
-  - Exemplo: `SAVESERVOSCRIPT=script1`
-- **RUNSERVOSCRIPT=[FILENAME]:** Executa script de servo.
-  - Exemplo: `RUNSERVOSCRIPT=script1`
+1. **MOPERACAO**
+   - Ativa o modo de operação.
+   - **Exemplo:** `MOPERACAO`
 
-### **Comandos de Controle da Esteira**
-- **ESTCALIB:** Calibra esteira.
-  - Exemplo: `ESTCALIB`
-- **ESTMOVDIR=[NROPASSOS]:** Move esteira para frente.
-  - Exemplo: `ESTMOVDIR=100`
-- **ESTMOVESQ=[NROPASSOS]:** Move esteira para trás.
-  - Exemplo: `ESTMOVESQ=50`
+2. **MCONFIG**
+   - Ativa o modo de configuração.
+   - **Exemplo:** `MCONFIG`
 
-### **Comandos de Impressão**
-- **IMPTXT=[TEXTO]:** Imprime texto.
-  - Exemplo: `IMPTXT=Teste`
-- **IMPBAR2=[TEXTO]:** Imprime código de barras.
-  - Exemplo: `IMPBAR2=123456`
+#### Comandos de Controle de Relés
 
----
+1. **RELE01=[ON|OFF]**
+   - Liga ou desliga o relé 01.
+   - **Exemplo:** `RELE01=ON`
 
-## **Relação de Hardwares**
-1. **Arduino Mega**
-2. **Kit braço robótico MARK2**
-3. **Impressora Térmica OEM TTL**
-4. **Display Nextion 3.7"**
-5. **Controlador de motor de passo**
-6. **Sensores DHT22**
-7. **Fontes de alimentação 12V e 5V**
-8. **Impressora 3D (ABS/PLA)**
+2. **RELE02=[ON|OFF]**
+   - Liga ou desliga o relé 02.
+   - **Exemplo:** `RELE02=OFF`
 
----
+#### Comandos de Controle de Servo Motores
 
-## **Pinagem do Equipamento**
+1. **SERVOSEL=[ServoNro]**
+   - Seleciona o servo para movimentação.
+   - **Exemplo:** `SERVOSEL=1`
 
-### **Motor de Passo**
-- IN1_01: Pino 34
-- IN2_01: Pino 35
-- IN3_01: Pino 36
-- IN4_01: Pino 37
+2. **SERVOMOV=[angulo]**
+   - Movimenta o servo para o ângulo especificado.
+   - **Exemplo:** `SERVOMOV=90`
 
-### **Relés**
-- pinRELE01: Pino 32
-- pinRELE02: Pino 33
+3. **SAVESERVOSCRIPT=[arquivo]**
+   - Salva um script de movimentação.
+   - **Exemplo:** `SAVESERVOSCRIPT=movimento1.txt`
 
-### **Sensor DHT22**
-- DHT22Pin: Pino A9
+4. **RUNSERVOSCRIPT=[arquivo]**
+   - Executa um script de movimentação.
+   - **Exemplo:** `RUNSERVOSCRIPT=movimento1.txt`
 
-### **Display Nextion**
-- Serial1 (RX/TX)
+#### Comandos de Controle da Esteira
 
-### **Impressora Térmica**
-- Serial3 (RX/TX)
+1. **ESTCALIB**
+   - Calibra a esteira.
+   - **Exemplo:** `ESTCALIB`
 
-### **Speaker**
-- speakerPin: Pino 13
+2. **ESTMOVDIR=[passos]**
+   - Move a esteira para a direita.
+   - **Exemplo:** `ESTMOVDIR=100`
 
----
+3. **ESTMOVESQ=[passos]**
+   - Move a esteira para a esquerda.
+   - **Exemplo:** `ESTMOVESQ=100`
 
+4. **ESTGRAVAMOD=[modulo]**
+   - Grava a posição do módulo.
+   - **Exemplo:** `ESTGRAVAMOD=1`
+
+#### Comandos de Impressão
+
+1. **IMPTXT=[texto]**
+   - Imprime um texto.
+   - **Exemplo:** `IMPTXT=Teste`
+
+2. **IMPBAR2=[texto]**
+   - Imprime um código de barras.
+   - **Exemplo:** `IMPBAR2=123456`
+
+3. **IMPCUT**
+   - Corta o papel.
+   - **Exemplo:** `IMPCUT`
+
+### Elaboração de Receitas
+
+As receitas são sequências de comandos armazenadas em arquivos no cartão SD. Para criar uma receita:
+
+1. Planeje as etapas e ações.
+2. Use os comandos disponíveis para definir as operações.
+3. Salve a sequência em um arquivo `.txt` no cartão SD.
+4. Carregue e execute a receita com os comandos `LOAD` e `RUNSERVOSCRIPT`.
+
+**Exemplo de Receita:**
+
+Arquivo `receita1.txt`:
+```
+BEGIN
+SHOW=Menu
+RELE01=ON
+SERVOSEL=2
+SERVOMOV=45
+IMPTXT=Iniciado
+RELE01=OFF
+END
+```
+
+Execute com:
+```
+LOAD=receita1.txt
+RUNSERVOSCRIPT=receita1.txt
+```
+
+### Observações
+
+1. Sempre valide a configuração dos dispositivos antes de executar comandos.
+2. Teste as receitas em um ambiente controlado antes de implementar em produção.
+3. Utilize os comandos de calibragem (`ESTCALIB`) para evitar falhas mecânicas.
+
+Essa documentação abrange os comandos necessários e explana a criação de receitas para automação.
