@@ -192,4 +192,4 @@ RUNSERVOSCRIPT=receita1.txt
 2. Teste as receitas em um ambiente controlado antes de implementar em produção.
 3. Utilize os comandos de calibragem (`ESTCALIB`) para evitar falhas mecânicas.
 
-Essa documentação abrange os comandos necessários e explana a criação de receitas para automação.
+
