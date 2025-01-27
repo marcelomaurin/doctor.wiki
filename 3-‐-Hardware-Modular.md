@@ -1,156 +1,145 @@
-# Documentação do Módulo de PH do Projeto Doctor
+
+# README: Módulo de Controle de PH - Projeto Doctor
 
 ## Visão Geral
-
-O hardware modular permite a realização de exames específicos utilizando amostras apresentadas a ele. O módulo é responsável por:
-- Ler a amostra disponibilizada;
-- Realizar o exame;
-- Apresentar o laudo final.
-
-As operações externas se limitam às seguintes atividades:
-1. **Início da Operação:** Informar ao módulo que ele deve realizar o exame da amostra apresentada.
-2. **Aguardar Resultado:** Verificar se o exame foi finalizado (retorno booleano).
-3. **Emitir Laudo:** Retornar o laudo do exame processado.
-
-### Comunicação Entre Transporte e Módulo
-A comunicação entre o módulo de transporte e o módulo de PH ocorre via serial, onde o módulo de transporte atua como mestre. Este envia comandos ao módulo e aguarda a conclusão para tomar ações subsequentes.
+Este módulo realiza a leitura de amostras químicas, como o pH, utilizando componentes modulares e comunicação serial. Ele é projetado para funcionar de forma integrada com outros módulos do sistema Doctor, permitindo uma operação precisa e flexível.
 
 ---
 
-## Componentes do Módulo de PH
+## Comandos Documentados
 
-### Lista de Componentes
-- **Arduino Nano**
-- **Shield Nano**
-- **Módulo de PH**
-- **Módulo de Controle de Motor de Passo**
-- **Motor de Passo NEMA 17**
-- **Fim de Curso (1 unidade)**
-- **Peças para Construção de CNC**
-- **Peças Impressas em Impressora 3D (ABS/PLA)**
-
-O sistema é flexível, permitindo a inclusão de outros exames que possam ser realizados em hardware similar.
-
----
-
-## Comandos Disponíveis
-Abaixo estão listados os comandos implementados no módulo de PH, juntamente com suas descrições e exemplos de uso.
-
-### Comandos Básicos
-
-#### CALLMODULO
-- **Descrição:** Inicia a execução do módulo.
+### **CALLMODULO**
+- **Descrição:** Inicia o exame no módulo.
 - **Exemplo:** `CALLMODULO`
 
-#### WAITMODULO
+### **WAITMODULO**
 - **Descrição:** Verifica se o exame foi finalizado.
-- **Retorno:** `ATIVO` ou `INATIVO`.
 - **Exemplo:** `WAITMODULO`
 
-#### RETMODULO
-- **Descrição:** Retorna o laudo do exame processado.
+### **RETMODULO**
+- **Descrição:** Retorna o resultado do exame processado.
 - **Exemplo:** `RETMODULO`
 
----
-
-## Comandos de Movimentação
-
-### MOVERDIR
-- **Descrição:** Move o motor para a direita.
+### **MOVERDIR**
+- **Descrição:** Move o motor de passo para a direita.
 - **Exemplo:** `MOVERDIR`
 
-### MOVERLONGDIR
-- **Descrição:** Move o motor longamente para a direita.
+### **MOVERLONGDIR**
+- **Descrição:** Move o motor de passo longamente para a direita.
 - **Exemplo:** `MOVERLONGDIR`
 
-### MOVERESQ
-- **Descrição:** Move o motor para a esquerda.
+### **MOVERESQ**
+- **Descrição:** Move o motor de passo para a esquerda.
 - **Exemplo:** `MOVERESQ`
 
-### MOVERLONGESQ
-- **Descrição:** Move o motor longamente para a esquerda.
+### **MOVERLONGESQ**
+- **Descrição:** Move o motor de passo longamente para a esquerda.
 - **Exemplo:** `MOVERLONGESQ`
 
-### MOVERFIMCURSOESQ
-- **Descrição:** Move o motor até o fim de curso à esquerda.
+### **MOVERFIMCURSOESQ**
+- **Descrição:** Move o motor até o sensor de fim de curso à esquerda.
 - **Exemplo:** `MOVERFIMCURSOESQ`
 
-### RETCARRO
-- **Descrição:** Retorna o carro ao ponto inicial.
+### **RETCARRO**
+- **Descrição:** Retorna o motor de passo à posição inicial.
 - **Exemplo:** `RETCARRO`
 
----
-
-## Comandos de Leitura
-
-### LEITURA_PH
-- **Descrição:** Exibe o valor de pH atual.
+### **LEITURA_PH**
+- **Descrição:** Lê e retorna o valor atual de pH.
 - **Exemplo:** `LEITURA_PH`
 
-### LEITURA_TEMP
-- **Descrição:** Exibe a temperatura atual.
+### **LEITURA_TEMP**
+- **Descrição:** Lê e retorna a temperatura atual.
 - **Exemplo:** `LEITURA_TEMP`
 
-### ATIVA_PH
-- **Descrição:** Ativa a leitura contínua de pH.
+### **ATIVA_PH**
+- **Descrição:** Ativa a leitura contínua do sensor de pH.
 - **Exemplo:** `ATIVA_PH`
 
-### DESATIVA_PH
-- **Descrição:** Desativa a leitura contínua de pH.
+### **DESATIVA_PH**
+- **Descrição:** Desativa a leitura contínua do sensor de pH.
 - **Exemplo:** `DESATIVA_PH`
 
----
-
-## Comandos de Calibração
-
-### CALIBRAR
+### **CALIBRAR**
 - **Descrição:** Inicia a calibração geral do sistema.
 - **Exemplo:** `CALIBRAR`
 
-### CALIBRARPH4
-- **Descrição:** Inicia a calibração com solução de pH 4.
+### **CALIBRARPH4**
+- **Descrição:** Inicia a calibração do sensor de pH utilizando solução de referência pH 4.
 - **Exemplo:** `CALIBRARPH4`
 
-### CALIBRARPH7
-- **Descrição:** Inicia a calibração com solução de pH 7.
+### **CALIBRARPH7**
+- **Descrição:** Inicia a calibração do sensor de pH utilizando solução de referência pH 7.
 - **Exemplo:** `CALIBRARPH7`
 
-### CALIBRARPH10
-- **Descrição:** Inicia a calibração com solução de pH 10.
+### **CALIBRARPH10**
+- **Descrição:** Inicia a calibração do sensor de pH utilizando solução de referência pH 10.
 - **Exemplo:** `CALIBRARPH10`
 
----
-
-## Comandos de Processo
-
-### ENXAGUE
-- **Descrição:** Inicia o processo de enxágue do sistema.
+### **ENXAGUE**
+- **Descrição:** Inicia o processo de enxágue do módulo.
 - **Exemplo:** `ENXAGUE`
 
----
-
-## Observações
-1. **Criação de Receitas:**
-   - Combine comandos sequencialmente para criar processos específicos.
-   - Exemplo de receita básica para análise:
-     ```
-     CALLMODULO
-     WAITMODULO
-     RETMODULO
-     ```
-
-2. **Movimentação Segura:** Sempre verifique o estado do fim de curso antes de movimentar o motor para evitar danos ao sistema.
-
-3. **Calibração:** Realize a calibração regularmente para garantir a precisão das leituras de pH e temperatura.
+### **MAN**
+- **Descrição:** Exibe a lista completa de comandos disponíveis no sistema.
+- **Exemplo:** `MAN`
 
 ---
 
-## Operações Externas
+## Observações Técnicas
 
-### Configuração e Parametrização
-Cada módulo pode ser configurado e calibrado individualmente através de sua conexão independente com o HMI. Isso permite o carregamento de uma aplicação específica para ajustes detalhados.
+1. **Calibração Avançada:**
+   - Os comandos de calibração (`CALIBRARPH4`, `CALIBRARPH7`, `CALIBRARPH10`) utilizam fórmulas para ajustar o coeficiente do sensor de pH. Esses ajustes podem variar conforme o hardware e devem ser documentados para cada módulo.
+
+2. **Debounce no Fim de Curso:**
+   - A lógica para o sensor de fim de curso inclui um tempo de debounce configurado para evitar leituras falsas. Este tempo pode ser ajustado na constante `TEMPO_DEBOUNCE`.
+
+3. **Movimentação Longa:**
+   - Os comandos `MOVERLONGDIR` e `MOVERLONGESQ` permitem movimentação contínua do motor de passo. Certifique-se de que o motor não exceda os limites físicos para evitar danos.
+
+4. **Retorno do Carro:**
+   - O comando `RETCARRO` depende do estado do sensor de fim de curso para interromper o movimento. Ajustes no `FIM_CURSO` podem ser necessários para adaptação ao hardware.
+
+5. **Controle de Flag:**
+   - O controle de flags como `flg_PH` e `flgCallModulo` assegura que os comandos sejam executados na ordem correta. Garantir que esses flags estejam sincronizados evita comportamentos inesperados.
+
+6. **Buffer Serial:**
+   - O buffer processa comandos recebidos via serial e garante que múltiplos comandos possam ser enviados em sequência. Isso é útil para automação.
 
 ---
 
-## Recursos Adicionais
-- [Vídeo demonstrativo: Movimentação de módulo Arduino Projeto Doctor](https://www.youtube.com/watch?v=j2v38-neGK8)
+## Exemplo de Receita de Operação
+
+Aqui está um exemplo de como executar uma receita utilizando os comandos disponíveis:
+
+### **Fluxo de Operação:**
+
+1. Retornar o carro à posição inicial:
+   ```plaintext
+   RETCARRO
+   ```
+
+2. Iniciar o exame:
+   ```plaintext
+   CALLMODULO
+   ```
+
+3. Aguardar a conclusão do exame:
+   ```plaintext
+   WAITMODULO
+   ```
+
+4. Emitir o laudo:
+   ```plaintext
+   RETMODULO
+   ```
+
+5. Enxaguar o módulo após o exame:
+   ```plaintext
+   ENXAGUE
+   ```
+
+### **Nota:**
+Certifique-se de calibrar o sensor de pH antes de iniciar o exame, utilizando os comandos de calibração apropriados (`CALIBRARPH4`, `CALIBRARPH7`, ou `CALIBRARPH10`).
+
+---
