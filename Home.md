@@ -1,4 +1,6 @@
 A documentação a seguir foi criada por Marcelo Maurin Martins
+Duvidas ou sugestões entre em contato: marcelomaurinmartins@gmail.com
+
 
 E visa atender e documentar o projeto DOCTOR.
 
