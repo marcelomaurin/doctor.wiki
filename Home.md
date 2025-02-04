@@ -13,6 +13,7 @@ Tendo previsão de entrega para 2025, podendo ainda sofrer modificação conform
 O doctor é um projeto conforme apresentado, como forma de conceito.
 Ele é um equipamento modular, que prova que é possível construir equipamentos modulares, e através de técnicas de programação, permite agregar novas features, sem que haja necessidade de troca total do equipamento.
 
+
 [![Explicação do projeto](https://img.youtube.com/vi/vHSf_7R83Xo/0.jpg)](https://www.youtube.com/watch?v=vHSf_7R83Xo)
 
 ## Divisão lógica dos módulos
