@@ -56,9 +56,9 @@ Cada módulo possui um micro controlador, e possui apenas 3 comandos com o mundo
 
 
 ## Conclusão
-Através deste equipamento, é apresentado um conceito único, que permite um aproveitamento integrado, onde reduz o custo de aquisição de novos equipamentos, pois permite o aproveitamento de partes comuns. E agregando características a equipamentos já produzidos.
-A validação deste conceito, permite o desenvolvimento de um novo tipo de conceito, onde é possível diversos fabricantes conversarem entre sí, desenvolvendo módulos. E aproveitando conceitos, sem a necessidade de construção integral de equipamentos.
-Reduzindo drasticamente o custo, e aumentando a produtividade. Tornando a área da saúde mais sustentável e menos dispendiosa.
+Através deste equipamento, é apresentado um conceito, que permite um aproveitamento integrado, onde reduz o custo de aquisição de novos equipamentos, barateando o desenvolvimento.
+
+Através das tecnicas de modularização de equipamento, são obtidos melhora considerável no projeto. Onde os construtores irão gastar esforços não em toda a etapa do projeto, porem irão realmente se focar na etapa que tem maior afinidade. Tais como construção de sensores. Aumentando a velocidade dos projetos, diminuindo custos. 
 
 
 
