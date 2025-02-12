@@ -11,11 +11,11 @@ Abaixo estão os comandos disponíveis no sistema, divididos por categorias. Est
 
 #### Comandos Básicos
 
-1. **BEGIN**
+1. **INICIO**
    - Reinicia o sistema, executando a função `Reset()` para restaurar todos os parâmetros e variáveis ao estado inicial.
    - **Exemplo:** `BEGIN`
 
-2. **END**
+2. **FIM**
    - Similar ao comando `BEGIN`, executa o comando `Reset()` e retorna todos os parâmetros ao estado inicial.
    - **Exemplo:** `END`
 
