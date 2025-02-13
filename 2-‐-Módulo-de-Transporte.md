@@ -87,6 +87,10 @@ Abaixo estão os comandos disponíveis no sistema, divididos por categorias. Est
    - Exibe uma mensagem e aguarda a confirmação do usuário.
    - **Exemplo:** `MSGSTOP=Processo Finalizado`
 
+5. **BEEPMSG=[mensagem]**
+   - Exibe uma mensagem e aguarda a confirmação do usuário.
+   - **Exemplo:** `BEEPMSG=Processo Finalizado`
+
 #### Comandos de Operação
 
 1. **MOPERACAO**
@@ -107,23 +111,6 @@ Abaixo estão os comandos disponíveis no sistema, divididos por categorias. Est
    - Liga ou desliga o relé 02.
    - **Exemplo:** `RELE02=OFF`
 
-#### Comandos de Controle de Servo Motores
-
-1. **SERVOSEL=[ServoNro]**
-   - Seleciona o servo para movimentação.
-   - **Exemplo:** `SERVOSEL=1`
-
-2. **SERVOMOV=[angulo]**
-   - Movimenta o servo para o ângulo especificado.
-   - **Exemplo:** `SERVOMOV=90`
-
-3. **SAVESERVOSCRIPT=[arquivo]**
-   - Salva um script de movimentação.
-   - **Exemplo:** `SAVESERVOSCRIPT=movimento1.txt`
-
-4. **RUNSERVOSCRIPT=[arquivo]**
-   - Executa um script de movimentação.
-   - **Exemplo:** `RUNSERVOSCRIPT=movimento1.txt`
 
 #### Comandos de Controle da Esteira
 
@@ -165,6 +152,12 @@ Abaixo estão os comandos disponíveis no sistema, divididos por categorias. Est
 3. **IMPCUT**
    - Corta o papel.
    - **Exemplo:** `IMPCUT`
+
+#### Comandos de Modulos
+
+1. **SENDMSG=[dev],[MSG]**
+   - Imprime um texto.
+   - **Exemplo:** `SENDMSG=1,MAN`
 
 ### Elaboração de Receitas
 
