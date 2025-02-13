@@ -127,9 +127,9 @@ Abaixo estão os comandos disponíveis no sistema, divididos por categorias. Est
 
 #### Comandos de Controle da Esteira
 
-1. **ESTCALIB**
+1. **CALIBRACAO**
    - Calibra a esteira.
-   - **Exemplo:** `ESTCALIB`
+   - **Exemplo:** `CALIBRACAO`
 
 2. **ESTMOVDIR=[passos]**
    - Move a esteira para a direita.
@@ -139,8 +139,8 @@ Abaixo estão os comandos disponíveis no sistema, divididos por categorias. Est
    - Move a esteira para a esquerda.
    - **Exemplo:** `ESTMOVESQ=100`
 
-4. **ESTGRAVAMOD=[modulo]**
-   - Grava a posição do módulo.
+4. **RETORNOCARRO**
+   - Retorna o carro.
    - **Exemplo:** `ESTGRAVAMOD=1`
 
 #### Comandos de Impressão
