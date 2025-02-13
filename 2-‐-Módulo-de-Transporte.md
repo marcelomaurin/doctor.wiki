@@ -130,18 +130,27 @@ Abaixo estão os comandos disponíveis no sistema, divididos por categorias. Est
 1. **CALIBRACAO**
    - Calibra a esteira.
    - **Exemplo:** `CALIBRACAO`
-
-2. **ESTMOVDIR=[passos]**
+2. **MOVEPASSO=[passos]**
+   - Move a esteira para passos a partir do ponto zero.
+   - **Exemplo:** `MOVEPASSO=100`
+3. **MOVEDIR=[passos]**
    - Move a esteira para a direita.
-   - **Exemplo:** `ESTMOVDIR=100`
-
-3. **ESTMOVESQ=[passos]**
-   - Move a esteira para a esquerda.
-   - **Exemplo:** `ESTMOVESQ=100`
-
-4. **RETORNOCARRO**
+   - **Exemplo:** `MOVEDIR=100`
+4. **MOVEESQ=[passos]**
+   - Move a esteira para a Esquerda.
+   - **Exemplo:** `MOVEDIR=100`
+5. **RETORNOCARRO**
    - Retorna o carro.
-   - **Exemplo:** `ESTGRAVAMOD=1`
+   - **Exemplo:** `RETORNOCARRO`
+6. **POSFIMSERVA**
+   - Move para o fim de curso da direita.
+   - **Exemplo:** `POSFIMSERVA`
+
+#### Comandos de Controle da Braco Robotico
+
+1. **MOVESERVO**
+   - Move o servo motor do braço.
+   - **Exemplo:** `MOVESERVO=[nro],[angulo]`
 
 #### Comandos de Impressão
 
